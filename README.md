@@ -11,6 +11,8 @@
 > **Catch cross-domain architectural blast radius before shipping code.**
 > *Inspired by Peter Naur’s "Programming as Theory Building".*
 
+Try it here: https://open-naur.streamlit.app/
+
 ---
 
 ### The Problem: Alignment Tax
